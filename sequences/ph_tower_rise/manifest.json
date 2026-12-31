@@ -1,0 +1,24 @@
+{
+  "slug": "ph_tower_rise",
+  "source": "ph_tower_rise.mp4 + DIS flow climax + 2K anchors (v6.7)",
+  "mobileMode": "retina-vertical",
+  "desktop": {
+    "frames": 144,
+    "width": 1600,
+    "height": 900,
+    "size_mb": 23.25,
+    "avg_kb": 165.3,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 108,
+    "width": 1170,
+    "height": 2260,
+    "size_mb": 15.04,
+    "avg_kb": 142.6,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

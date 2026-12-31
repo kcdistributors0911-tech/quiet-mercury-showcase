@@ -1,0 +1,24 @@
+{
+  "slug": "ceylaky_aerial_cinema",
+  "source": "ceylaky_aerial_cinema.mp4",
+  "mobileMode": "portrait",
+  "desktop": {
+    "frames": 96,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 34.67,
+    "avg_kb": 369.8,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 72,
+    "width": 810,
+    "height": 1080,
+    "size_mb": 13.09,
+    "avg_kb": 186.2,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

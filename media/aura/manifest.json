@@ -1,0 +1,16 @@
+{
+  "source": "orelien_engine_a_cinema.mp4",
+  "duration_s": 6.25,
+  "desktop": {
+    "count": 150,
+    "width": 1280,
+    "total_kb": 11044.1,
+    "path": "desktop/frame_%04d.webp"
+  },
+  "mobile": {
+    "count": 75,
+    "width": 1280,
+    "total_kb": 5559.2,
+    "path": "mobile/frame_%04d.webp"
+  }
+}

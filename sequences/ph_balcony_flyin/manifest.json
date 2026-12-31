@@ -1,0 +1,24 @@
+{
+  "slug": "ph_balcony_flyin",
+  "source": "Continuous 2K Floor-14 optical push (zero-snap v6.7)",
+  "mobileMode": "retina-vertical",
+  "desktop": {
+    "frames": 80,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 11.34,
+    "avg_kb": 145.2,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 64,
+    "width": 1170,
+    "height": 2260,
+    "size_mb": 6.12,
+    "avg_kb": 97.9,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

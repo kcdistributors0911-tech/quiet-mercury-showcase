@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 88" fill="none">
+  <defs>
+    <radialGradient id="pbg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#F27D72" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#11090A"/>
+    </radialGradient>
+    <linearGradient id="pf1" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FDE4CF"/>
+      <stop offset="45%" stop-color="#F27D72"/>
+      <stop offset="100%" stop-color="#9A342E"/>
+    </linearGradient>
+    <linearGradient id="pf2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5EB"/>
+      <stop offset="50%" stop-color="#FB9278"/>
+      <stop offset="100%" stop-color="#C94A4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="88" rx="44" fill="url(#pbg)"/>
+  <ellipse cx="80" cy="44" rx="42" ry="30" fill="url(#pf1)" stroke="#FDE4CF" stroke-opacity="0.55" stroke-width="1"/>
+  <polygon points="80,22 106,34 106,54 80,66 54,54 54,34" fill="url(#pf2)" stroke="#FFF7ED" stroke-opacity="0.72" stroke-width="0.9"/>
+  <line x1="80" y1="14" x2="80" y2="22" stroke="#FFEDD5" stroke-opacity="0.65" stroke-width="0.8"/>
+  <line x1="80" y1="66" x2="80" y2="74" stroke="#FFEDD5" stroke-opacity="0.45" stroke-width="0.8"/>
+  <circle cx="69" cy="35" r="3" fill="#FFFFFF" fill-opacity="0.88"/>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "slug": "ph_interior_fitout",
+  "source": "8 mullion-aligned sharp architectural stages (silky v6.7)",
+  "mobileMode": "retina-vertical",
+  "desktop": {
+    "frames": 120,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 14.44,
+    "avg_kb": 123.2,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 96,
+    "width": 1170,
+    "height": 2260,
+    "size_mb": 8.12,
+    "avg_kb": 86.6,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "xilan_cinnamon_cinema",
+  "source": "xilan_cinnamon_cinema.mp4",
+  "mobileMode": "macro",
+  "desktop": {
+    "frames": 96,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 15.06,
+    "avg_kb": 160.6,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 72,
+    "width": 1170,
+    "height": 658,
+    "size_mb": 7.32,
+    "avg_kb": 104.1,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

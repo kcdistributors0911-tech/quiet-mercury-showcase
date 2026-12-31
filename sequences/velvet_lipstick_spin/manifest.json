@@ -1,0 +1,24 @@
+{
+  "slug": "velvet_lipstick_spin",
+  "source": "velvet_lipstick_spin.mp4",
+  "mobileMode": "macro",
+  "desktop": {
+    "frames": 96,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 9.61,
+    "avg_kb": 102.5,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 72,
+    "width": 1170,
+    "height": 658,
+    "size_mb": 4.64,
+    "avg_kb": 66.0,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}

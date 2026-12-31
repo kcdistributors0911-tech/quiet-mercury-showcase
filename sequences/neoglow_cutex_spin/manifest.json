@@ -1,0 +1,24 @@
+{
+  "slug": "neoglow_cutex_spin",
+  "source": "neoglow_cutex_spin.mp4",
+  "mobileMode": "macro",
+  "desktop": {
+    "frames": 96,
+    "width": 1920,
+    "height": 1080,
+    "size_mb": 14.13,
+    "avg_kb": 150.7,
+    "pattern": "desktop/f_{index:04d}.webp"
+  },
+  "mobile": {
+    "frames": 72,
+    "width": 1170,
+    "height": 658,
+    "size_mb": 6.24,
+    "avg_kb": 88.7,
+    "pattern": "mobile/f_{index:04d}.webp"
+  },
+  "poster": "poster.webp",
+  "posterMobile": "poster_mobile.webp",
+  "lastFrame": "last_frame.webp"
+}
